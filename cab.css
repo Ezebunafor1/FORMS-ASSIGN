@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    align-content: center;
+}
+.cap{
+    background-color:rgb(5, 5, 120);
+    color: white;
+    padding: 1em;
+    
+
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    minmax:(200px, 1%),
+    }

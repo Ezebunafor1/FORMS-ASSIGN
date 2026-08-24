@@ -1,0 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+background-color:papayawhip
+
+}
+
+h1{
+    color: azure;
+    font-size: 30px;
+    align-content: center;
+
+}
+label{
+    color: black;
+}

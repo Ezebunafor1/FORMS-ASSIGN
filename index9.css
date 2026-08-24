@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(31, 158, 116);
+}
+main{
+    background-color: white;
+    margin: 20px auto;
+    width: 700px;
+    border: 1px solid white;
+    border-radius: 8px;
+    padding: 40px;
+}
+.cup{
+    display: flex;
+    gap: 20px;
+}
+#Last-name{
+    display: inline-block;
+    border-radius: 8px;
+    width: 300px;
+}
+#First-name{
+    border-radius:8px;
+    width: 300px;
+    display: inline-block;
+}
+#email-Address{
+    width: 600px;
+    border-radius: 8px;
+    margin-bottom: 15px ;
+}
+.input-box{
+    margin-top: 20px;
+}
+.radio-box{
+    display: flex;
+    gap: 10px;
+}
+.radio{
+    
+    border: 1px solid hsl(169, 82%, 27%);
+    padding: 15px;
+    border-radius: 5px;
+    width: 300px;
+    height: 10px;
+}
+textarea{
+    width: 700px;
+    resize: none;
+    border-radius: 8px;
+}
+.check{
+    display: flex;
+    gap: 8px;
+}
+button{
+    padding: 10px;
+    color: white;
+    font-size: 20px;
+    background-color: rgb(12, 54, 40);
+    width: 700px;
+}
